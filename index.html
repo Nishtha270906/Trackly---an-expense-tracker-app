@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trackly</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        Trackly
+    </header>
+    <div id="outer">
+
+        <div class="cards">
+            <div id="one">Total Balance</div>
+            <div id="two">Monthly Income</div>
+            <div id="three">Monthly Expense</div>
+           
+
+        </div>
+
+        <div id="trans">
+            <div id="form">
+                <h2>ADD TRANSACTION</h2>
+                <form>
+                    ENTER DATE
+                    <input type="date" placeholder="DATE" id="date">
+                    ENTER AMOUNT
+                    <input type="number" placeholder="AMOUNT" id="amount">
+
+
+                    <label for="category">CATEGORY</label>
+                    <select id="category" name="category">
+                        <option value="" disabled selected>Select Category</option>
+                        <option value="Food">Food</option>
+                        <option value="Salary">Salary</option>
+                        <option value="Shopping">Shopping</option>
+                        <option value="Bills">Bills</option>
+                        <option value="Entertainment">Entertainment</option>
+                    </select>
+                    <button id="add-btn">Add Expense</button>
+                </form>
+            </div>
+            <div id="history">
+                <h2>TRANSACTION HISTORY</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Category</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="list">
+                        
+                    </tbody>
+
+
+                </table>
+            </div>
+
+
+        </div>
+    </div>
+
+    </div>
+
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <footer id="foot">
+         <p id="copy-rights">&#xA9;2026 Trackly. All rights reserved.</p>
+          <p>Made with <span id="heart">&#9829;</span></p>
+
+    </footer>
+
+</body>
+<script src="index.js"> </script>
+
+</html>
+
